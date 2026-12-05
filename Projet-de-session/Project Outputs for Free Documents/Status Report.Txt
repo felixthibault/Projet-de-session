@@ -1,0 +1,18 @@
+Output: Gerber Files
+Type  : Gerber
+From  : Variant [[No Variations]] of PCB Document [Projet de session.PcbDoc]
+   Generated File[Projet de session.GTO]
+   Generated File[Projet de session.GTS]
+   Generated File[Projet de session.GTL]
+   Generated File[Projet de session.GBL]
+   Generated File[Projet de session.GBS]
+   Generated File[Projet de session.GBO]
+   Generated File[Projet de session.GKO]
+   Generated File[Projet de session.EXTREP]
+   Generated File[Projet de session.REP]
+
+
+Files Generated   : 9
+Documents Printed : 0
+
+Finished Output Generation At 02:04:19 On 2026-12-05
