@@ -1,0 +1,3 @@
+Layer Pairs Export File for PCB: D:\Projet-de-session\Projet de session.PcbDoc
+LayersSetName=Top_Bot_Plated_Thru_Holes|DrillFile=projet de session-plated.txt|DrillLayers=gtl,gbl
+LayersSetName=Top_Bot_NonPlated_Thru_Holes|DrillFile=projet de session-nonplated.txt|DrillLayers=gtl,gbl
